@@ -27,3 +27,7 @@ reports/
 html-snapshots/
 .playwright-mcp/
 AGENTS.md
+# photo-processing
+.venv-photo/
+photo-processing/processed/
+processed/
